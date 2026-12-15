@@ -36,7 +36,7 @@ resource "aws_lambda_function" "analyzer" {
   function_name = "${var.project_name}-analyzer"
   role          = aws_iam_role.analyzer.arn
 
-  runtime = "python3.12"
+  runtime = "python3.15"
   handler = "index.lambda_handler"
 
   filename         = data.archive_file.analyzer.output_path
@@ -66,7 +66,7 @@ resource "aws_lambda_function" "receiver" {
   function_name = "${var.project_name}-receiver"
   role          = aws_iam_role.receiver.arn
 
-  runtime = "python3.12"
+  runtime = "python3.15"
   handler = "index.lambda_handler"
 
   filename         = data.archive_file.receiver.output_path

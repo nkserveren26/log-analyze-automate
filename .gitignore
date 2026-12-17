@@ -1,0 +1,19 @@
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Terraform lock file
+# ※ .terraform.lock.hcl はGit管理することを推奨
+# .terraform.lock.hcl
+
+# Sensitive variables
+*.tfvars
+*.tfvars.json
+
+# Lambda zip file
+*.zip

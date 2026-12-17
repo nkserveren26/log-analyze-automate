@@ -26,6 +26,9 @@ def lambda_handler(event, context):
     path_parameters = event.get("pathParameters") or {}
     received_secret = path_parameters.get("secret")
 
+    print("describe event")
+    print(event)
+
     if received_secret != WEBHOOK_SECRET:
         print("Invalid webhook secret")
         return response(403, {"message": "Forbidden"})

@@ -11,3 +11,8 @@ output "receiver_lambda_name" {
 output "analyzer_lambda_name" {
   value = aws_lambda_function.analyzer.function_name
 }
+
+output "aws_account_id" {
+  description = "AWS Account ID"
+  value       = data.aws_caller_identity.current.account_id
+}

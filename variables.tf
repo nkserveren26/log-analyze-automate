@@ -13,7 +13,7 @@ variable "project_name" {
 variable "log_group_name" {
   description = "CloudWatch Logs group to analyze"
   type        = string
-  default     = "/aws/lambda/error-generator"
+  default     = "/aws/lambda/error-generator-kn"
 }
 
 variable "bedrock_model_id" {
